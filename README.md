@@ -1,0 +1,2 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142.svg)](https://make.fun) [![rank](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/novananda-alif/makefun-maze64/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/novananda-alif/makefun-maze64/reward.svg)](https://make.fun)
+# maze64
